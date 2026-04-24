@@ -31,7 +31,7 @@ Maps float timestamps to a list of observation dictionaries. See [Data Format](D
 |---|---|
 | `compress(round_place, bayesian)` | Collapses multiple observations at the same timestamp into one using a **weighted arithmetic mean** (weighted by `NUMPOINTS × CONFIDENCE`). Confidence is updated via `update_confidence` or `update_confidence_bayesian`. |
 | `compress_geometric(round_place)` | Same collapse but uses a **weighted geometric mean** for the positions. |
-| `compress_geometric_iterative(round_place, bayesian)` | Iterative pairwise geometric mean — computes the geometric mean of the first two points, then uses that result with the third point, and so on. |
+| `compress_geometric_iterative(round_place, bayesian)` | Iterative pairwise geometric mean; computes the geometric mean of the first two points, then uses that result with the third point, and so on. |
 
 #### Cross-Player Combination
 
