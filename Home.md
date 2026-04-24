@@ -1,5 +1,5 @@
 
-# Spatial-Temporal Tracking & Aggregation — Project Wiki
+# Spatial-Temporal Tracking & Aggregation
 
 Welcome to the wiki for the **Spatial-Temporal Tracking & Aggregation** project. This system ingests position-tracking data from multiple sources (e.g., multiple sensors or cameras covering the same game), merges them into a single high-confidence dataset, and exposes the result through a clean interface.
 
