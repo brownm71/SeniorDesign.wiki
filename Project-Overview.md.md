@@ -22,7 +22,7 @@ This library fuses all those feeds into one dataset, propagates confidence mathe
 Every position measurement carries a `CONFIDENCE` value between 0 and 1. Higher values mean the source trusted that reading more. All averaging and merging operations are **confidence-weighted**, so high-confidence readings pull the result more strongly.
 
 ### NUMPOINTS
-Every stored data point also tracks `NUMPOINTS` — how many raw observations were merged to create it. This acts as a second weighting dimension alongside confidence.
+Every stored data point also tracks `NUMPOINTS` — how many raw observations were merged to create it. This acts as a second weighting dimension alongside confidence if Bayesian confidence updating is not used.
 
 ### Standard Deviation (SD)
 After any merge operation, per-point standard deviation is computed from the spread of contributing raw points. A net dataset-level SD is also stored in the metadata. This gives consumers a reliable uncertainty envelope around every position.
