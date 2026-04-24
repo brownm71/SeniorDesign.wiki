@@ -40,7 +40,7 @@ These methods combine `self` with `other` (a second `Player` object for the same
 | Method | Description |
 |---|---|
 | `combine_arithmetic(other, bayesian)` | Weighted arithmetic mean of positions. Compresses either player first if they have multiple points at a timestamp. |
-| `combine_geometric(other)` | Weighted geometric mean — pools all points from both players at each timestamp and computes the geometric mean. |
+| `combine_geometric(other)` | Weighted geometric mean; pools all points from both players at each timestamp and computes the geometric mean. |
 | `combine_geometric_iterative(other, bayesian)` | Pairwise iterative geometric mean across two players. |
 
 #### Analysis Helpers
