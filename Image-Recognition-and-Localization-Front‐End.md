@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Image Recognition &amp; Localization</h1>
+<!--StartFragment--><html><head></head><body>
 <p>This page documents the image recognition and real-world localization subsystem, which serves as the primary data ingestion layer for the spatial-temporal aggregation library. It is responsible for detecting a reference marker in video frames, tracking objects frame-by-frame, and converting pixel coordinates into real-world positions that are fed into the STI pipeline.</p>
 <hr>
 <h2>Overview</h2>
