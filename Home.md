@@ -15,6 +15,7 @@ Welcome to the wiki for the **Spatial-Temporal Tracking & Aggregation** project.
 6. [Simulating Flawed Data — `flaw.py`](Flaw-and-Evaluation.md)
 7. [Graphing & Analysis — `graphing.py`](Graphing-and-Analysis.md)
 8. [Algorithms Deep Dive](Algorithms.md)
+9. [Image Recognition and Localization](https://github.com/brownm71/SeniorDesign/wiki/Image-Recognition-and-Localization-Front%E2%80%90End)
 9. [Quickstart](Quickstart.md)
 
 ---
